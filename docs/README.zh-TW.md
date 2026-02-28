@@ -7,7 +7,7 @@
 > 一款清新美觀的 Astro 靜態博客主題模板
 > 
 > ![Node.js >= 22](https://img.shields.io/badge/node.js-%3E%3D22-brightgreen) 
-![pnpm >= 9](https://img.shields.io/badge/pnpm-%3E%3D9-blue)
+![npm](https://img.shields.io/badge/npm-enabled-blue)
 ![Astro](https://img.shields.io/badge/Astro-5.17.2-orange)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9.2-blue)
 >
@@ -83,7 +83,7 @@
 ### 環境要求
 
 - Node.js ≤ 22
-- pnpm ≤ 9
+- npm（建議使用 Node.js 自帶的 npm）
 
 ### 本地開發部署
 
@@ -101,11 +101,7 @@
    ```
 3. **安裝依賴：**
    ```bash
-   # 如果沒有安裝 pnpm，先安裝
-   npm install -g pnpm
-   
-   # 安裝專案依賴
-   pnpm install
+   npm install
    ```
 
 4. **配置部落格：**
@@ -113,7 +109,7 @@
 
 5. **啟動開發伺服器：**
    ```bash
-   pnpm dev
+   npm run dev
    ```
    部落格將在 `http://localhost:4321` 可用
 
@@ -127,9 +123,9 @@
 
    輸出目錄： `dist`
 
-   建置命令： `pnpm run build`
+   建置命令： `npm run build`
 
-   安裝命令： `pnpm install`
+   安裝命令： `npm install`（或 CI 用 `npm ci`）
 
    [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/CuteLeaf/Firefly&project-name=Firefly&repository-name=Firefly)
    [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/CuteLeaf/Firefly)
@@ -212,15 +208,15 @@ comment: true    # 是否允許留言
 
 | Command                    | Action                                              |
 |:---------------------------|:----------------------------------------------------|
-| `pnpm install`             | 安裝依賴                                            |
-| `pnpm dev`                 | 在 `localhost:4321` 啟動本地開發伺服器              |
-| `pnpm build`               | 建置網站至 `./dist/`                                |
-| `pnpm preview`             | 本地預覽已建置的網站                                |
-| `pnpm check`               | 檢查程式碼中的錯誤                                  |
-| `pnpm format`              | 使用 Biome 格式化您的程式碼                         |
-| `pnpm new-post <filename>` | 建立新文章                                          |
-| `pnpm astro ...`           | 執行 `astro add`, `astro check` 等指令              |
-| `pnpm astro --help`        | 顯示 Astro CLI 說明                                 |
+| `npm install`              | 安裝依賴                                            |
+| `npm run dev`              | 在 `localhost:4321` 啟動本地開發伺服器              |
+| `npm run build`            | 建置網站至 `./dist/`                                |
+| `npm run preview`          | 本地預覽已建置的網站                                |
+| `npm run check`            | 檢查程式碼中的錯誤                                  |
+| `npm run format`           | 使用 Biome 格式化您的程式碼                         |
+| `npm run new-post -- <filename>` | 建立新文章                                     |
+| `npm run astro -- ...`     | 執行 `astro add`, `astro check` 等指令              |
+| `npm run astro -- --help`  | 顯示 Astro CLI 說明                                 |
 
 ## 🙏 致謝
 

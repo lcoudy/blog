@@ -7,7 +7,7 @@
 > Свежий и красивый шаблон темы блога Astro
 > 
 > ![Node.js >= 22](https://img.shields.io/badge/node.js-%3E%3D22-brightgreen) 
-![pnpm >= 9](https://img.shields.io/badge/pnpm-%3E%3D9-blue)
+![npm](https://img.shields.io/badge/npm-enabled-blue)
 ![Astro](https://img.shields.io/badge/Astro-5.17.2-orange)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9.2-blue)
 >
@@ -83,7 +83,7 @@
 ### Требования
 
 - Node.js ≤ 22
-- pnpm ≤ 9
+- npm（рекомендуется npm, поставляемый с Node.js）
 
 ### Локальная разработка
 
@@ -101,11 +101,7 @@
    ```
 3. **Установить зависимости:**
    ```bash
-   # Установите pnpm, если еще не установлен
-   npm install -g pnpm
-   
-   # Установить зависимости проекта
-   pnpm install
+   npm install
    ```
 
 4. **Настроить блог:**
@@ -113,7 +109,7 @@
 
 5. **Запустить сервер разработки:**
    ```bash
-   pnpm dev
+   npm run dev
    ```
    Блог будет доступен по адресу `http://localhost:4321`
 
@@ -127,9 +123,9 @@
 
    Каталог вывода: `dist`
 
-   Команда сборки: `pnpm run build`
+   Команда сборки: `npm run build`
 
-   Команда установки: `pnpm install`
+   Команда установки: `npm install`（в CI: `npm ci`）
 
    [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/CuteLeaf/Firefly&project-name=Firefly&repository-name=Firefly)
    [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/CuteLeaf/Firefly)
@@ -215,15 +211,15 @@ comment: true    # Включить комментарии
 
 | Команда                    | Действие                                            |
 |:---------------------------|:----------------------------------------------------|
-| `pnpm install`             | Установить зависимости                              |
-| `pnpm dev`                 | Запустить локальный сервер разработки на `localhost:4321` |
-| `pnpm build`               | Собрать сайт в `./dist/`                            |
-| `pnpm preview`             | Локальный предварительный просмотр собранного сайта |
-| `pnpm check`               | Проверить код на наличие ошибок                     |
-| `pnpm format`              | Отформатировать код с помощью Biome                 |
-| `pnpm new-post <filename>` | Создать новую статью                                |
-| `pnpm astro ...`           | Выполнить `astro add`, `astro check` и другие команды |
-| `pnpm astro --help`        | Показать справку Astro CLI                          |
+| `npm install`              | Установить зависимости                              |
+| `npm run dev`              | Запустить локальный сервер разработки на `localhost:4321` |
+| `npm run build`            | Собрать сайт в `./dist/`                            |
+| `npm run preview`          | Локальный предварительный просмотр собранного сайта |
+| `npm run check`            | Проверить код на наличие ошибок                     |
+| `npm run format`           | Отформатировать код с помощью Biome                 |
+| `npm run new-post -- <filename>` | Создать новую статью                           |
+| `npm run astro -- ...`     | Выполнить `astro add`, `astro check` и другие команды |
+| `npm run astro -- --help`  | Показать справку Astro CLI                          |
 
 ## 🙏 Благодарности
 
